@@ -12,7 +12,7 @@ keiyoushi {
 
     source {
         lang = "tr"
-        baseUrl = "https://golgebahcesi.com"
+        baseUrl = "https://golgebahcesi.com/"
         versionId = 2
     }
 
