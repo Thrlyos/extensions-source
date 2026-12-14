@@ -11,7 +11,7 @@ keiyoushi {
 
     source {
         lang = "tr"
-        baseUrl = "https://okutoon.net"
+        baseUrl = "https://cm9wtk.okutoon.social/"
     }
 
     deeplink {
