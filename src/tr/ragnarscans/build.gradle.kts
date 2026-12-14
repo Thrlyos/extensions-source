@@ -12,7 +12,7 @@ keiyoushi {
 
     source {
         lang = "tr"
-        baseUrl = "https://ragnarscans2.com"
+        baseUrl = "https://ragnarscans2.com/"
         versionId = 2
     }
 }
